@@ -1,7 +1,7 @@
-// ===== Script: 17 episodes, 6 panels each. cast: [who, x, expression, pose, opts] =====
-// Episodes live in data/series/ai/ep1.js … ep17.js
+// ===== Script: 20 episodes, 6 panels each. cast: [who, x, expression, pose, opts] =====
+// Episodes live in data/series/ai/ep1.js … ep20.js
 LBC.registerSeries({id:'ai',icon:'chip',color:'#22B8A7',t:T("AI & Computers","AI与计算机"),
- desc:T("How computers work, from 0s and 1s to machine learning, large language models, AI agents, AI weather forecasts, soft robots, AI protein design and AI that predicts how plant-based plastics behave under heat.","计算机如何工作：从0和1，到机器学习、大语言模型、AI智能体、AI天气预报、软体机器人、AI蛋白质设计和AI预测生物基塑料的热性质。"),
+ desc:T("How computers work, from 0s and 1s to machine learning, large language models, AI agents, retrieval and memory, workflows and tool calls, and guiding the work with evals. Plus AI weather forecasts, soft robots, AI protein design and AI that predicts how plant-based plastics behave under heat.","计算机如何工作：从0和1，到机器学习、大语言模型、AI智能体、检索和记忆、工作流和工具调用，以及用评测来引导工作。还有AI天气预报、软体机器人、AI蛋白质设计和AI预测生物基塑料的热性质。"),
  grade:T("Links to information technology in grades 7–9","对应七至九年级信息科技"),
  // Episode titles, one per file data/series/ai/ep<N>.js (in order). Must match each episode's t.
  titles:[
@@ -22,4 +22,7 @@ LBC.registerSeries({id:'ai',icon:'chip',color:'#22B8A7',t:T("AI & Computers","AI
   T("Soft Swim by Light","光控软游泳"), // ep15
   T("From Words to Proteins","从文字到蛋白质"), // ep16
   T("Before It Melts","还没熔化之前"), // ep17
+  T("What's on the Desk","桌上有什么"), // ep18
+  T("Who Picks the Next Step","谁来选下一步"), // ep19
+  T("What Counts as Done","怎样才算完成"), // ep20
  ]});
