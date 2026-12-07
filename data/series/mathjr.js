@@ -1,7 +1,8 @@
 // ===== Math Detectives Junior: Shanghai 6th-grade math review (沪教版 五·四学制 六年级) =====
-// Episodes live in data/series/mathjr/ep1.js … ep18.js
+// Episodes live in data/series/mathjr/ep1.js … ep19.js
+// Plan notes: ep19 powers of rational numbers / 有理数的乘方 (base, exponent; 2^n paper folds; (−2)² vs −2²)
 LBC.registerSeries({id:'mathjr',icon:'calc',color:'#E07A1F',t:T("Math Detectives Junior","小小数学侦探"),
- desc:T("Factors and multiples, fractions, ratios, percentages as part of a whole, pie charts, circles, negative numbers, equations, inequalities, boxes, averages, angles, possibility, cylinders and cones, and scale: a quick review of the 6th-grade toolkit.","因数与倍数、分数、比和比例、百分数（部分占总量）、扇形统计图、圆与扇形、负数、方程、不等式、长方体、平均数、角、可能性、圆柱与圆锥，以及比例尺：快速复习六年级的数学工具箱。"),
+ desc:T("Factors and multiples, fractions, ratios, percentages as part of a whole, pie charts, circles, negative numbers, powers, equations, inequalities, boxes, averages, angles, possibility, cylinders and cones, and scale: a quick review of the 6th-grade toolkit.","因数与倍数、分数、比和比例、百分数（部分占总量）、扇形统计图、圆与扇形、负数、乘方、方程、不等式、长方体、平均数、角、可能性、圆柱与圆锥，以及比例尺：快速复习六年级的数学工具箱。"),
  grade:T("6th-grade math review","六年级数学复习"),
  // Episode titles, one per file data/series/mathjr/ep<N>.js (in order). Must match each episode's t.
  titles:[
@@ -23,4 +24,5 @@ LBC.registerSeries({id:'mathjr',icon:'calc',color:'#E07A1F',t:T("Math Detectives
   T("Three Cones Fill a Can","三个圆锥装满一罐"), // ep16
   T("The Thumb-Sized Football Field","拇指大的足球场"), // ep17
   T("Half the Circle","半个圆"), // ep18
+  T("Four Folds, Sixteen Layers","折四次，十六层"), // ep19
  ]});
